@@ -1698,6 +1698,19 @@ def inject_task_slides(slides):
                 if kind == 'reading':
                     mtxt = re.search(r'<div[^>]*\bclass="ic-reading"[^>]*>.*?<p>(.*?)</p>',
                                      exp, re.S)
+                    if not mtxt:
+                        # Leitura identificada so pelo data-kind (artefato com estilo inline,
+                        # ex.: e-mail com cabecalho De/Para/Asunto): o <p> tem atributos e os
+                        # primeiros sao campos do cabecalho ou a saudacao (que termina em ':'). Sem isto a ancora
+                        # nao casava e o slide dizia "esta e a primeira linha" sem linha
+                        # nenhuma (daniel-bastos aulas 34-36, 01/12/2026).
+                        m = re.search(r'data-kind="reading"(.*)', exp, re.S)
+                        corpo = m.group(1) if m else ''
+                        mtxt = next((p for p in re.finditer(r'<p[^>]*>(.*?)</p>', corpo, re.S)
+                                     if not re.match(r'\s*<strong>[^<]*:</strong>', p.group(1))
+                                     and len(re.sub(r'<[^>]+>', '', p.group(1)).strip()) >= 20
+                                     and not re.sub(r'<[^>]+>', '', p.group(1)).strip().endswith(':')),
+                                    None)
                 else:
                     # A fala do diálogo vive num <div class="dialogue-bubble">, NUNCA num
                     # <p> — é assim no shell do modelo (helen-mendes) e em tudo que o
