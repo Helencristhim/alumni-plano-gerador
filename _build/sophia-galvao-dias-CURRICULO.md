@@ -146,8 +146,14 @@ provided that / in case*.
 |---|---|---|---|---|
 | 23 | FALA | **The Museum Field Trip** — bloco D; fato dono: museu (passeio da escola a um museu de arte) | **condições de futuro além do if**: *unless* (= if not), *as long as / provided that* (só com essa condição) × *in case* (precaução); presente depois da conjunção, nunca *will*. É a antiga aula 19 (*first conditional*, B1) elevada para B2 | TED-Ed, Why do we have museums? (YouTube) |
 
-**A próxima da fila (24) é a antiga 20** (voz passiva no present simple, B1), a elevar para B2 com tema da
-lista de blocos.
+### Aula 24 (gerada em 02/12/2026)
+
+| # | Formato | Tema | Foco linguístico | Vídeo em aula |
+|---|---|---|---|---|
+| 24 | LEITURA | **How Froyo Is Made** — bloco C; fato dono: frozen yogurt | **voz passiva nos tempos do presente**: *is made* (processo) × *is being made* (agora) × *has been made* (resultado agora); *by* + agente só quando importa. É a antiga aula 20 (passiva no present simple, B1) elevada para B2 | SciShow Kids, Make Your Own Ice Cream! (YouTube) |
+
+**A próxima da fila (25) é a antiga 21** (*zero conditional*, B1), a elevar para B2 sem repetir o *unless / as long
+as / in case* da 23. A antiga 22 (passiva no passado) ainda não foi dada: quando entrar, contraste com a 24.
 
 **Vídeo em aula é liberado para a Sophia** (Helen, 01/10/2026): player YouTube *nocookie* embutido no slide, com as perguntas em stickers logo abaixo. Se não carregar na conexão dela, a professora pula.
 
