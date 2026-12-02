@@ -152,8 +152,14 @@ provided that / in case*.
 |---|---|---|---|---|
 | 24 | LEITURA | **How Froyo Is Made** — bloco C; fato dono: frozen yogurt | **voz passiva nos tempos do presente**: *is made* (processo) × *is being made* (agora) × *has been made* (resultado agora); *by* + agente só quando importa. É a antiga aula 20 (passiva no present simple, B1) elevada para B2 | SciShow Kids, Make Your Own Ice Cream! (YouTube) |
 
-**A próxima da fila (25) é a antiga 21** (*zero conditional*, B1), a elevar para B2 sem repetir o *unless / as long
-as / in case* da 23. A antiga 22 (passiva no passado) ainda não foi dada: quando entrar, contraste com a 24.
+### Aula 25 (gerada em 02/12/2026)
+
+| # | Formato | Tema | Foco linguístico | Vídeo em aula |
+|---|---|---|---|---|
+| 25 | FALA | **Altinha at Recess** — bloco B; fato dono: altinha no recreio | **zero conditional para regras e verdades de sempre**: *if / when / whenever* + presente, com presente, imperativo ou *can / might* no resultado, contrastado com o *if + will* da 23 (uma situação só, no futuro). É a antiga aula 21 (*zero conditional*, B1) elevada para B2 | SOCCSTER, Learn Soccer Juggling in 4 Quick Steps (YouTube) |
+
+**A próxima da fila (26) é a antiga 22** (voz passiva no past simple, B1), a elevar para B2 e contrastar com a passiva
+nos tempos do presente da 24 — sugestão: *was made / was being made / had been made*, ou passiva com modal.
 
 **Vídeo em aula é liberado para a Sophia** (Helen, 01/10/2026): player YouTube *nocookie* embutido no slide, com as perguntas em stickers logo abaixo. Se não carregar na conexão dela, a professora pula.
 
