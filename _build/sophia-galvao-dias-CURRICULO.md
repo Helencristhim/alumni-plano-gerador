@@ -140,6 +140,15 @@ sem colidir com *be supposed to* da 35. Tema já anunciado no fechamento da 21: 
 *second conditional* da 37 nem com o *third* da 55 — sugestão: condicionais de futuro com *unless / as long as /
 provided that / in case*.
 
+### Aula 23 (gerada em 02/12/2026)
+
+| # | Formato | Tema | Foco linguístico | Vídeo em aula |
+|---|---|---|---|---|
+| 23 | FALA | **The Museum Field Trip** — bloco D; fato dono: museu (passeio da escola a um museu de arte) | **condições de futuro além do if**: *unless* (= if not), *as long as / provided that* (só com essa condição) × *in case* (precaução); presente depois da conjunção, nunca *will*. É a antiga aula 19 (*first conditional*, B1) elevada para B2 | TED-Ed, Why do we have museums? (YouTube) |
+
+**A próxima da fila (24) é a antiga 20** (voz passiva no present simple, B1), a elevar para B2 com tema da
+lista de blocos.
+
 **Vídeo em aula é liberado para a Sophia** (Helen, 01/10/2026): player YouTube *nocookie* embutido no slide, com as perguntas em stickers logo abaixo. Se não carregar na conexão dela, a professora pula.
 
 Cada aula abre com o **veredito da professora** sobre o "Recommend it" da aula anterior. A leitura (aulas pares) é **sempre em voz alta, juntas**, nunca silenciosa.
